@@ -2,7 +2,7 @@
 ### Rundeck Version Compatibility
 2.0.0+
 
-### ChangeLog
+### Changes
 **New Features**
 + Support for optionally specifying a custom Freemarker template for generating the HipChat message content
 
@@ -23,7 +23,7 @@
 ### Rundeck Version Compatibility
 1.5.3+
 
-### ChangeLog
+### Changes
 **New Features**
 + First release - Sends rundeck notification messages to a HipChat room 
 
