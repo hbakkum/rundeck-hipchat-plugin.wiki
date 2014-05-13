@@ -29,7 +29,7 @@
 
 ***
 
-## Rundeck HipChat Plugin 1.1.0 Release
+## Rundeck HipChat Plugin 1.0.0 Release
 ### Rundeck Version Compatibility
 1.5.3+
 
