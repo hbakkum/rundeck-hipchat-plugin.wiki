@@ -10,7 +10,7 @@
 **Description:** HipChat API authentication token. Notification level token will do.   
 **Required:** True  
 **Specified:**  
-_Plugin version 1.1.0_   
+_Plugin version 1.0.0_   
 Job configuration page in GUI
      
 _Plugin version 1.2.0_   
