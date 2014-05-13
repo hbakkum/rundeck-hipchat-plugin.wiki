@@ -37,5 +37,9 @@ In either your framework or project property file.
 **configure project:**  
 `project.plugin.Notification.HipChatNotification.messageTemplateLocation=value`
 
-## Custom Message Template (Plugin Version 1.2.0+ only)
-A custom message template can be specified (see above plugin property, _messageTemplateLocation_) which will overwrite the default template that is bundled with the plugin.
+## Custom Message Template 
+(Plugin Version 1.2.0+ only)   
+A custom message template can be specified (see above plugin property, _messageTemplateLocation_) which will overwrite the default template that is bundled with the plugin. The template must be written using the [FreeMarker](http://freemarker.org/) template language. The following model will be available in the template:
+
++ All execution data attributes listed [here](http://rundeck.org/2.1.1/developer/notification-plugin.html#execution-data)
++ _trigger_ - the name of the trigger event that caused the notification; value will be one of, start|failure|success 
