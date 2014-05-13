@@ -23,6 +23,8 @@
     **configure project:**  
     `project.plugin.Notification.HipChatNotification.apiAuthToken=value`
 
+    See [rundeck documentation](http://rundeck.org/2.1.1/administration/configuration-file-reference.html) for more information on configuration files.
+
 2. Copy the plugin jar (rundeck-hipchat-plugin-1.3.0.jar) into your $RDECK_BASE/libext - no restart of rundeck required.
 
 ***
