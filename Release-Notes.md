@@ -17,9 +17,11 @@
 ### Upgrade Instructions
 1. Copy your HipChat API Auth token into either your framework or project property file.
     
-    **configure framework:** `framework.plugin.Notification.HipChatNotification.apiAuthToken=value`
+    **configure framework:** 
+    `framework.plugin.Notification.HipChatNotification.apiAuthToken=value`
     
-    **configure project:** `project.plugin.Notification.HipChatNotification.apiAuthToken=value`
+    **configure project:** 
+    `project.plugin.Notification.HipChatNotification.apiAuthToken=value`
 
 2. Copy the plugin jar (rundeck-hipchat-plugin-1.3.0.jar) into your $RDECK_BASE/libext - no restart of rundeck required.
 
