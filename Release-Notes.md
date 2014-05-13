@@ -6,9 +6,13 @@
 **New Features**
 + Support for optionally specifying a custom Freemarker template for generating the HipChat message content
 
+**Improvements**
++ API Auth Token plugin property scope changed from 'unspecified' to 'project' allowing token to be defined once only in framework or project property file
+
 **Bug Fixes**
 
 ### Known Issues
++ https://github.com/hbakkum/rundeck-hipchat-plugin/issues/2
 
 ### Upgrade Instructions
 
@@ -20,6 +24,8 @@
 ### ChangeLog
 **New Features**
 + First release - Sends rundeck notification messages to a HipChat room 
+
+**Improvements**
 
 **Bug Fixes**
 
