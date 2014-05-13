@@ -35,4 +35,4 @@
 First release, see [installation instructions](https://github.com/hbakkum/rundeck-hipchat-plugin#installation-instructions).
 
 ### Known Issues
-Pre Rundeck 2.0 notification plugins only support "Instance" scoped configuration properties which means HipChat API token and room configuration must be entered in the gui each time you configure a notification (as opposed to specifying these once in a project property file).
++ Pre Rundeck 2.0 notification plugins only support "Instance" scoped configuration properties which means HipChat API token and room configuration must be entered in the gui each time you configure a notification (as opposed to specifying these once in a project property file).
