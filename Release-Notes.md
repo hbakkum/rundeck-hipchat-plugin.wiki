@@ -1,4 +1,8 @@
 ## Rundeck HipChat Plugin 1.2.0 Release
+
+### Release Date
+13 May 2014
+
 ### Rundeck Version Compatibility
 2.0.0+
 
@@ -30,6 +34,10 @@
 ***
 
 ## Rundeck HipChat Plugin 1.0.0 Release
+
+### Release Date
+22 Jun 2013
+
 ### Rundeck Version Compatibility
 1.5.3+
 
