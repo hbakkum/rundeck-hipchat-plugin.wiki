@@ -2,14 +2,14 @@
 **Name:** room   
 **Description:** HipChat room to send notification message to   
 **Required:** True   
-**Specified:** Job configuration page in GUI
+**Configured In:** Job configuration page in GUI
 ***
 
   
 **Name:** apiAuthToken   
 **Description:** HipChat API authentication token. Notification level token will do.   
 **Required:** True  
-**Specified:**  
+**Configured In:**  
 _Plugin version 1.0.0_   
 Job configuration page in GUI
      
@@ -28,7 +28,7 @@ In either your framework or project property file.
 **Name:** messageTemplateLocation (Plugin Version 1.2.0+ only)  
 **Description:** Absolute path to a FreeMarker template that will be used to generate the notification message. If unspecified a default message template will be used.   
 **Required:** False  
-**Specified:**    
+**Configured In:**    
 In either your framework or project property file. 
     
 **configure framework:**  
