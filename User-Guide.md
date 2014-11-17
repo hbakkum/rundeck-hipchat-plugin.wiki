@@ -29,7 +29,7 @@ In either your framework or project property file.
 
 **Name:** apiVersion   
 **Description:** HipChat API version to use  
-**Required:** False (defaules to v1)    
+**Required:** False (defaults to v1)    
 **Configured In:**  
 **Since:** 1.3.0  
 **Configured In:**   
