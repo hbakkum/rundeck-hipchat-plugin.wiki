@@ -2,17 +2,19 @@
 **Name:** room   
 **Description:** HipChat room to send notification message to   
 **Required:** True   
-**Configured In:** Job configuration page in GUI
+**Configured In:** Job configuration page in GUI  
+**Since:** 1.0.0   
 ***
 
-**Name:** apiAuthToken 
-**Description:** HipChat API authentication token. Notification level token will do.
-**Required:** True
-**Configured In:**  
+**Name:** apiAuthToken    
+**Description:** HipChat API authentication token. Notification level token will do.    
+**Required:** True  
+**Configured In:** 
+**Since:** 1.0.0   
 _Plugin version 1.0.0_   
 Job configuration page in GUI
      
-_Plugin version 1.2.0_   
+_Plugin version 1.2.0+_   
 In either your framework or project property file. 
     
 **configure framework:**  
@@ -21,25 +23,30 @@ In either your framework or project property file.
 **configure project:**  
 `project.plugin.Notification.HipChatNotification.apiAuthToken=value`
   
-**Name:** apiVersion 
-**Description:** HipChat API version
-**Required:** False (defaules to v1)  
-**Configured In:**  
-**Since:** 1.3.0
-**Configured In:** 
-In either your framework or project property file:
-**configure framework:**  
-`framework.plugin.Notification.HipChatNotification.apiVersion=value`
-    
-**configure project:**  
-`project.plugin.Notification.HipChatNotification.apiVersion=value`
-  
-  
+
 ***
 
-**Name:** messageTemplateLocation (Plugin Version 1.2.0+ only)  
+
+**Name:** apiVersion   
+**Description:** HipChat API version to use  
+**Required:** False (defaules to v1)    
+**Configured In:**  
+**Since:** 1.3.0  
+**Configured In:**   
+In either your framework or project property file.   
+ 
+**configure framework:**    
+`framework.plugin.Notification.HipChatNotification.apiVersion=value`  
+    
+**configure project:**  
+`project.plugin.Notification.HipChatNotification.apiVersion=value`  
+   
+***
+
+**Name:** messageTemplateLocation 
 **Description:** Absolute path to a FreeMarker template that will be used to generate the notification message. If unspecified a default message template will be used.   
 **Required:** False  
+**Since:** 1.2.0  
 **Configured In:**    
 In either your framework or project property file. 
     
