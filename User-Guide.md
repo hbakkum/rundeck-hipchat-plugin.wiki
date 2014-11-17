@@ -5,7 +5,6 @@
 **Configured In:** Job configuration page in GUI
 ***
 
-  
 **Name:** apiAuthToken   
 **Description:** HipChat API authentication token. Notification level token will do.   
 **Required:** True  
@@ -21,6 +20,19 @@ In either your framework or project property file.
     
 **configure project:**  
 `project.plugin.Notification.HipChatNotification.apiAuthToken=value`
+  
+**Name:** apiVersion
+**Description:** HipChat API version
+**Required:** False (defaules to v1)  
+**Configured In:**  
+**Since:** 1.3.0
+**Configured In:** 
+In either your framework or project property file:
+**configure framework:**  
+`framework.plugin.Notification.HipChatNotification.apiVersion=value`
+    
+**configure project:**  
+`project.plugin.Notification.HipChatNotification.apiVersion=value`
   
   
 ***
