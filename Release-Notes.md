@@ -19,6 +19,8 @@
 ### Upgrade Instructions
 1. Delete pprevious plugin version and then copy the plugin jar (rundeck-hipchat-plugin-1.3.0.jar) into your $RDECK_BASE/libext - no restart of rundeck required.
 
+2. If required, see the [user guide](https://github.com/hbakkum/rundeck-hipchat-plugin/wiki/User-Guide) for instructions on how to use HipChat API v2. 
+
 ***
 
 ## Rundeck HipChat Plugin 1.2.0 Release
