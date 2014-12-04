@@ -1,3 +1,26 @@
+## Rundeck HipChat Plugin 1.4.0 Release
+
+### Release Date
+4 Dec 2014
+
+### Rundeck Version Compatibility
+2.0.0+
+
+### Changes
+**New Features**
++ Ability to send notification to multiple rooms
+
+**Improvements**
+
+**Bug Fixes**
+
+### Known Issues
+
+### Upgrade Instructions
+1. Delete previous plugin version and then copy the plugin jar (rundeck-hipchat-plugin-1.4.0.jar) into your $RDECK_BASE/libext - no restart of rundeck required.
+
+***
+
 ## Rundeck HipChat Plugin 1.3.0 Release
 
 ### Release Date
