@@ -1,16 +1,18 @@
 ## Plugin Configuration Options
 **Name:** room   
-**Description:** HipChat room to send notification message to   
+**Description:** HipChat room name or ID (ID is recommended) to send notification message to   
 **Required:** True   
+**Since:** 1.0.0  
 **Configured In:** Job configuration page in GUI  
-**Since:** 1.0.0   
+(Plugin Version 1.4.0+ only)
+You can specify multiple rooms by separating them with a comma. If you are using HipChat API v2 then you may need to configure an auth token per room (see below)
 ***
 
 **Name:** apiAuthToken    
 **Description:** HipChat API authentication token. Notification level token will do.    
 **Required:** True  
-**Configured In:** 
 **Since:** 1.0.0   
+**Configured In:** 
 _Plugin version 1.0.0_   
 Job configuration page in GUI
      
@@ -23,6 +25,20 @@ In either your framework or project property file.
 **configure project:**  
 `project.plugin.Notification.HipChatNotification.apiAuthToken=value`
   
+_Plugin version 1.4.0+_
+If you are using HipChat API v2 and sending notifications to multiple rooms you may need to create a 'room notification' token per room. When generating the token, it is recommended that you specify 'rundeck' as the label as this will appear as the username for the notification in HipChat. A room notification token can be specified using the following format:   
+
+_${room_name_or_id}:${api_auth_token}_
+
+e.g. **12345:TT0Xj1dPMP4rOKbza4hqP2GNEgbtv9BZWisDavy0**
+
+Comma separate to specify tokens for multiple rooms:   
+**12345:TT0Xj1dPMP4rOKbza4hqP2GNEgbtv9BZWisDavy0, 2468:P2GNEgbtv9BZWisDavy0TT0Xj1dPMP4rOKbza4hq**
+
+If the ${room_name_or_id} component is dropped, then the token will be used as the default in the case where no token is found for a room:
+
+**12345:TT0Xj1dPMP4rOKbza4hqP2GNEgbtv9BZWisDavy0, 2468:P2GNEgbtv9BZWisDavy0TT0Xj1dPMP4rOKbza4hq, WisDavy0TT0Xj1dPdPMP4rOKbza4hqP2GNEgbt**                                                                                                                     
+^                                                                                                                default token
 
 ***
 
