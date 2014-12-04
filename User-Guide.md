@@ -25,7 +25,7 @@ In either your framework or project property file.
 **configure project:**  
 `project.plugin.Notification.HipChatNotification.apiAuthToken=value`
   
-_Plugin version 1.4.0+_
+_Plugin version 1.4.0+_  
 If you are using HipChat API v2 and sending notifications to multiple rooms you may need to create a 'room notification' token per room. When generating the token, it is recommended that you specify 'rundeck' as the label as this will appear as the username for the notification in HipChat. A room notification token can be specified using the following format:   
 
 _${room_name_or_id}:${api_auth_token}_
