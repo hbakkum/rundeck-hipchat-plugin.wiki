@@ -46,7 +46,6 @@ If the ${room_name_or_id} component is dropped, then the token will be used as t
 **Name:** apiVersion   
 **Description:** HipChat API version to use  
 **Required:** False (defaults to v1)    
-**Configured In:**  
 **Since:** 1.3.0  
 **Configured In:**   
 In either your framework or project property file.   
@@ -62,8 +61,7 @@ In either your framework or project property file.
 
 **Name:** proxyHost   
 **Description:** Proxy host to use when communicating to the HipChat API  
-**Required:** False    
-**Configured In:**  
+**Required:** False     
 **Since:** 1.5.0  
 **Configured In:**   
 In either your framework or project property file.   
@@ -79,7 +77,6 @@ In either your framework or project property file.
 **Name:** proxyPort   
 **Description:** Proxy port to use when communicating to the HipChat API  
 **Required:** False    
-**Configured In:**  
 **Since:** 1.5.0  
 **Configured In:**   
 In either your framework or project property file.   
