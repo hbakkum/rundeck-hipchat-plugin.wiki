@@ -56,7 +56,40 @@ In either your framework or project property file.
     
 **configure project:**  
 `project.plugin.Notification.HipChatNotification.apiVersion=value`  
-   
+
+  ***
+
+
+**Name:** proxyHost   
+**Description:** Proxy host to use when communicating to the HipChat API  
+**Required:** False    
+**Configured In:**  
+**Since:** 1.5.0  
+**Configured In:**   
+In either your framework or project property file.   
+ 
+**configure framework:**    
+`framework.plugin.Notification.HipChatNotification.proxyHost=value`  
+    
+**configure project:**  
+`project.plugin.Notification.HipChatNotification.proxyHost=value`  
+ 
+***
+
+**Name:** proxyPort   
+**Description:** Proxy port to use when communicating to the HipChat API  
+**Required:** False    
+**Configured In:**  
+**Since:** 1.5.0  
+**Configured In:**   
+In either your framework or project property file.   
+ 
+**configure framework:**    
+`framework.plugin.Notification.HipChatNotification.proxyPort=value`  
+    
+**configure project:**  
+`project.plugin.Notification.HipChatNotification.proxyPort=value`  
+ 
 ***
 
 **Name:** messageTemplateLocation 
