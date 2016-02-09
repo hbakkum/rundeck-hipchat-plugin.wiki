@@ -55,6 +55,7 @@
 ### Changes
 **New Features**
 + Support for HipChat API v2
++ Enable plugin to be used with locally hosted hipchat server
 
 **Improvements**
 
