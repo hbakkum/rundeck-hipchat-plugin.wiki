@@ -59,7 +59,7 @@ In either your framework or project property file.
   ***
 
 **Name:** hipchatServerBaseUrl   
-**Description:** Base URL of a hipchat server instance   
+**Description:** If your hosting your own hipchat server, then this property allows you to specify the base URL of your hipchat server
 **Required:** False    
 **Since:** 1.3.0  
 **Configured In:**   
