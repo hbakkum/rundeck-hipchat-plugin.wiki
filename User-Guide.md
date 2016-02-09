@@ -58,6 +58,18 @@ In either your framework or project property file.
 
   ***
 
+**Name:** hipchatServerBaseUrl   
+**Description:** Base URL of a hipchat server instance   
+**Required:** False    
+**Since:** 1.3.0  
+**Configured In:**   
+In either your framework or project property file.   
+ 
+**configure framework:**    
+`framework.plugin.Notification.HipChatNotification.hipchatServerBaseUrl=https\://myhipchatserver.com`  
+    
+**configure project:**  
+`project.plugin.Notification.HipChatNotification.hipchatServerBaseUrl=https\://myhipchatserver.com` 
 
 **Name:** proxyHost   
 **Description:** Proxy host to use when communicating to the HipChat API  
