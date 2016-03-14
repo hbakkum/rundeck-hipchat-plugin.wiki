@@ -1,6 +1,29 @@
 ## Rundeck HipChat Plugin 1.5.0 Release
 
 ### Release Date
+15 Mar 2016
+
+### Rundeck Version Compatibility
+2.0.0+
+
+### Changes
+**New Features**
++ Ability to trigger user notifications when sending a hipchat message 
+
+**Improvements**
+
+**Bug Fixes**
+
+### Known Issues
+
+### Upgrade Instructions
+1. Delete previous plugin version and then copy the plugin jar (rundeck-hipchat-plugin-1.6.0.jar) into your $RDECK_BASE/libext - no restart of rundeck required.
+
+***
+
+## Rundeck HipChat Plugin 1.5.0 Release
+
+### Release Date
 17 Dec 2014
 
 ### Rundeck Version Compatibility
