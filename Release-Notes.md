@@ -1,4 +1,4 @@
-## Rundeck HipChat Plugin 1.5.0 Release
+## Rundeck HipChat Plugin 1.6.0 Release
 
 ### Release Date
 15 Mar 2016
