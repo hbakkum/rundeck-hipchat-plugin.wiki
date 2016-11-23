@@ -41,6 +41,14 @@ If the ${room_name_or_id} component is dropped, then the token will be used as t
 ^                                                                                                                default token
 
 ***
+**Name:** apiAuthTokenOverride    
+**Description:** Overrides any HipChat API authentication tokens used in your framework or project property files. __NOTE__: Configuring tokens at this level will likely result in token duplication and will also mean that your token will be available in clear text within the rundeck UI. Only manage your API tokens here if you are comfortable with these issues and it is impractical to manage tokens in your framework or project properties files (which is the recommended approach). See the documentation for the apiAuthToken property above for a description of the format expected when you need to notify multiple rooms.
+**Required:** False  
+**Since:** 1.7.0   
+**Configured In:**  
+Job configuration page in GUI
+
+***
 
 
 **Name:** apiVersion   
