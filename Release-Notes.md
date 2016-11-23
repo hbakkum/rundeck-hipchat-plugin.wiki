@@ -1,6 +1,29 @@
 ## Rundeck HipChat Plugin 1.6.0 Release
 
 ### Release Date
+23 Nov 2016
+
+### Rundeck Version Compatibility
+2.0.0+
+
+### Changes
+**New Features**
++ Ability to override HipChat authentication token in the GUI. Note the preferred method of configuring the token is in either the framework or project property files 
+
+**Improvements**
+
+**Bug Fixes**
+
+### Known Issues
+
+### Upgrade Instructions
+1. Delete previous plugin version and then copy the plugin jar (rundeck-hipchat-plugin-1.7.0.jar) into your $RDECK_BASE/libext - no restart of rundeck required.
+
+***
+
+## Rundeck HipChat Plugin 1.6.0 Release
+
+### Release Date
 15 Mar 2016
 
 ### Rundeck Version Compatibility
